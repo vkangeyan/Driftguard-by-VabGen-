@@ -114,15 +114,10 @@ Open http://localhost:5173
 
 ---
 
-## Team
 
-| Name | Role |
-|------|------|
-| Vignesh Kangeyan | Regulatory Affairs Lead · Pharm.D. · MS Regulatory Affairs (MCPHS) |
-| Gokul Ravi | Lead Developer |
-| Aadarsh Selvaraj | Product & Data Engineer |
+ Vignesh Kangeyan MS.Regulatory Affairs Lead · Pharm.D. · MS Regulatory Affairs (MCPHS) 
 
-**Advisor (in discussion):** Joyeeta Mitra Mukherjee, CTO — UNAR Labs
+
 
 **Prior work:** VabGenRx — Harvard HSIL Hackathon Runner-Up (InterSystems Bonus Challenge)
 
